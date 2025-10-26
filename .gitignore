@@ -1,0 +1,40 @@
+# Sensitive Files
+*.key
+*.pem
+*credentials*
+*secrets*
+.env
+.env.*
+
+# API Keys and Tokens
+*apikey*
+*api-key*
+*token*
+
+# Backend Code (separate repository)
+backend/
+**/backend/
+
+# Build artifacts
+*.lso
+*.lsproject
+.cache/
+Cache/
+
+# System Files
+.DS_Store
+Thumbs.db
+*~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if any)
+node_modules/
+
+# Logs
+*.log
+logs/
